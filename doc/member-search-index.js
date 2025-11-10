@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"<Unnamed>","c":"Phytagoras","l":"hitungSisiMiring(double, double)","u":"hitungSisiMiring(double,double)"},{"p":"<Unnamed>","c":"Phytagoras","l":"main(String[])","u":"main(java.lang.String[])"},{"p":"<Unnamed>","c":"Phytagoras","l":"Phytagoras()","u":"%3Cinit%3E()"}];updateSearchResults();
